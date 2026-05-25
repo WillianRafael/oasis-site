@@ -1,15 +1,47 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+import { siteDescription, siteName, siteTitle, siteUrl } from "./seo";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://flypremium.com.br"),
-  title: "Oasis | Viagens e Experiências",
-  description:
-    "Viagens sob medida com inteligência em milhas, tarifas e curadoria humana.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: siteTitle,
+    template: `%s | ${siteName}`,
+  },
+  description: siteDescription,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  applicationName: siteName,
+  category: "travel",
+  keywords: [
+    "Oasis viagens",
+    "agência de viagens premium",
+    "consultoria de viagens",
+    "roteiros personalizados",
+    "passagens aéreas",
+    "hotéis e resorts",
+    "cruzeiros",
+    "seguro viagem",
+    "Curitiba",
+  ],
   openGraph: {
-    title: "Oasis | Viagens e Experiências",
-    description:
-      "Viagens sob medida com inteligência em milhas, tarifas e curadoria humana.",
+    title: siteTitle,
+    description: siteDescription,
+    url: "/",
+    siteName,
     locale: "pt_BR",
     type: "website",
     images: [
@@ -17,9 +49,15 @@ export const metadata: Metadata = {
         url: "/og/oasis.png",
         width: 1200,
         height: 630,
-        alt: "Oasis | Viagens e Experiências",
+        alt: "Oasis | Viagens Premium Planejadas",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/og/oasis.png"],
   },
 };
 

@@ -62,4 +62,19 @@ test.describe("Oasis landing page", () => {
     );
     expect(hasHorizontalOverflow).toBe(false);
   });
+
+  test("exposes SEO discovery routes for Google", async ({ request }) => {
+    const robots = await request.get("/robots.txt");
+    expect(robots.ok()).toBe(true);
+    expect(robots.headers()["content-type"]).toContain("text/plain");
+    expect(await robots.text()).toContain("Sitemap: https://oasisflypremium.wr3solutions.com/sitemap.xml");
+
+    const sitemap = await request.get("/sitemap.xml");
+    expect(sitemap.ok()).toBe(true);
+    expect(sitemap.headers()["content-type"]).toMatch(/application\/xml|text\/xml/);
+
+    const sitemapText = await sitemap.text();
+    expect(sitemapText).toContain("<loc>https://oasisflypremium.wr3solutions.com</loc>");
+    expect(sitemapText).not.toContain("/roteiros");
+  });
 });
