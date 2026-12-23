@@ -39,9 +39,9 @@ describe("site content", () => {
     ]);
   });
 
-  it("keeps premium experience entries available for the next design pass", () => {
+  it("keeps tailored experience entries available for the next design pass", () => {
     expect(experiences).toContain("Lua de mel inesquecível");
-    expect(experiences).toContain("Viagens premium sob medida");
+    expect(experiences).toContain("Viagens sob medida");
   });
 
   it("keeps the current process copy stable", () => {

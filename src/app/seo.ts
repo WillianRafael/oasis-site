@@ -2,7 +2,7 @@ export const siteUrl = "https://oasisflypremium.wr3solutions.com";
 
 export const siteName = "Oasis";
 
-export const siteTitle = "Oasis | Viagens Premium Planejadas";
+export const siteTitle = "Oasis | Viagens Planejadas";
 
 export const siteDescription =
-  "Planejamento personalizado de viagens premium, voos, hospedagens, cruzeiros, seguro viagem, transfer e experiências com curadoria humana.";
+  "A Oasis compara custo, tempo e conforto para ajudar você a escolher voos, hospedagens e experiências para a sua viagem.";

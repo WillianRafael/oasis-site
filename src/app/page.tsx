@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { siteTitle } from "./seo";
 import {
   ArrowUpRight,
   BadgeCheck,
@@ -37,7 +38,7 @@ export default function Home() {
             <Image src="/assets/oasis/logo.png" alt="Oasis" width={54} height={54} priority />
             <span>
               <strong>Oasis</strong>
-              <small>Viagens premium</small>
+              <small>Viagens Planejadas</small>
             </span>
           </a>
           <nav className="nav-links" aria-label="Seções">
@@ -50,7 +51,7 @@ export default function Home() {
         </header>
 
         <div className="hero-copy">
-          <p className="kicker">Oasis | Viagens premium</p>
+          <p className="kicker">{siteTitle}</p>
           <h1 id="hero-title">Viagens planejadas com inteligência, curadoria e atenção aos detalhes.</h1>
           <p>
             Planejamento personalizado de voos, hospedagens e experiências para quem quer viajar com
@@ -101,7 +102,7 @@ export default function Home() {
           <h2>Viajar bem começa antes do destino.</h2>
         </div>
         <p>
-          Planejar uma viagem premium não precisa ser uma maratona de abas abertas. A Oasis organiza
+          Planejar uma viagem não precisa ser uma maratona de abas abertas. A Oasis organiza
           escolhas, compara possibilidades e transforma a ideia da viagem em um plano claro,
           confortável e seguro.
         </p>
@@ -221,7 +222,7 @@ export default function Home() {
             experiência mais segura, fluida e bem resolvida.
           </p>
           <p>
-            Acredito que viagens premium exigem mais do que boas tarifas. Exigem atenção aos
+            Acredito que planejar uma viagem exige mais do que encontrar boas tarifas. Exige atenção aos
             detalhes, boas decisões e alguém que realmente acompanhe cada etapa.
           </p>
           <p>

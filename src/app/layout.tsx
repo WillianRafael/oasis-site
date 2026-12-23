@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   category: "travel",
   keywords: [
     "Oasis viagens",
-    "agência de viagens premium",
+    "agência de viagens planejadas",
     "consultoria de viagens",
     "roteiros personalizados",
     "passagens aéreas",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
         url: "/og/oasis.png",
         width: 1200,
         height: 630,
-        alt: "Oasis | Viagens Premium Planejadas",
+        alt: siteTitle,
       },
     ],
   },

@@ -3,6 +3,9 @@ import { expect, test } from "@playwright/test";
 test.describe("Oasis landing page", () => {
   test("renders the current landing page and keeps hidden sections out of the DOM", async ({ page }, testInfo) => {
     await page.goto("/");
+    await expect(page).toHaveTitle("Oasis | Viagens Planejadas");
+    await expect(page.locator(".hero-copy .kicker")).toHaveText("Oasis | Viagens Planejadas");
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", "Oasis | Viagens Planejadas");
 
     await expect(
       page.getByRole("heading", {

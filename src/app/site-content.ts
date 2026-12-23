@@ -31,7 +31,7 @@ export const experiences = [
   "Europa com curadoria personalizada",
   "Resorts para descansar de verdade",
   "Cruzeiros com conforto e clareza",
-  "Viagens premium sob medida",
+  "Viagens sob medida",
 ] as const;
 
 export const services = [
