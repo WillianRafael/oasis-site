@@ -86,8 +86,9 @@ a {
 }
 
 .brand img {
-  border: 1px solid rgba(213, 168, 80, 0.62);
-  border-radius: 50%;
+  /* O aro do selo D ocupa x=46..950 e y=40..922 no PNG de 1024 px. */
+  clip-path: ellipse(43.8% 42.7% at 48.63% 46.97%);
+  transform: scale(1.1416, 1.171) translate(1.37%, 3.03%);
 }
 
 .brand strong,
